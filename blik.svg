@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160">
+  <title>BLIK</title>
+  <defs><linearGradient id="dot" x2="1" y2="1"><stop stop-color="#ff6338"/><stop offset="1" stop-color="#df0049"/></linearGradient></defs>
+  <rect width="320" height="160" rx="24" fill="#0a0b10"/>
+  <g fill="#fff">
+    <path fill-rule="evenodd" d="M66 37h17v33a30 30 0 1 1-17 27Zm30 44a15 15 0 1 0 0 30 15 15 0 1 0 0-30"/>
+    <path d="M136 37h17v88h-17zm29 30h17v58h-17zm29-30h17v55l19-25h21l-23 28 25 30h-22l-20-26v26h-17z"/>
+  </g>
+  <circle cx="108" cy="43" r="13" fill="url(#dot)"/>
+</svg>

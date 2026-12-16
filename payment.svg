@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160">
+  <title>Metoda płatności</title>
+  <rect x="76" y="22" width="168" height="106" rx="16" fill="#ffb5c1" transform="rotate(12 160 80)"/>
+  <rect x="70" y="27" width="168" height="106" rx="16" fill="#182037" transform="rotate(-9 160 80)"/>
+  <g transform="rotate(-9 160 80)">
+    <path stroke="#fd4966" stroke-width="17" d="M70 57h168"/>
+    <path stroke="#fff" stroke-linecap="round" stroke-width="8" d="M93 108h45m15 0h9"/>
+    <circle cx="197" cy="104" r="12" fill="#ed244b"/><circle cx="211" cy="104" r="12" fill="#ffbd65"/>
+  </g>
+</svg>
